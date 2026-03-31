@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarifs, Abonnements & Planning — Académie de Danse de Paris</title>
+  <meta name="description" content="Découvrez les tarifs, abonnements et le planning hebdomadaire de l'Académie de Danse de Paris. Cours de danse classique, moderne et jazz pour tous niveaux.">
+  <link rel="canonical" href="https://academiedanseparis.fr/tarifs.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header role="banner">
+    <nav class="nav" aria-label="Navigation principale">
+      <div class="container">
+        <div class="nav__inner">
+          <a href="index.html" class="nav__logo">Académie de Danse<span>Paris · Fondée en 1987</span></a>
+          <ul class="nav__links" role="list">
+            <li><a href="index.html" class="nav__link">Accueil</a></li>
+            <li><a href="professeurs.html" class="nav__link">Professeurs</a></li>
+            <li><a href="galerie.html" class="nav__link">Galerie</a></li>
+            <li><a href="tarifs.html" class="nav__link active" aria-current="page">Tarifs & Planning</a></li>
+            <li><a href="inscriptions.html" class="nav__link">Inscriptions</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+          <a href="inscriptions.html" class="nav__cta">S'inscrire</a>
+          <button class="nav__burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <nav id="mobile-menu" class="nav__mobile" aria-label="Menu mobile" aria-hidden="true">
+      <button class="nav__mobile-close" aria-label="Fermer le menu">✕</button>
+      <a href="index.html" class="nav__mobile-link">Accueil</a>
+      <a href="professeurs.html" class="nav__mobile-link">Professeurs</a>
+      <a href="galerie.html" class="nav__mobile-link">Galerie</a>
+      <a href="tarifs.html" class="nav__mobile-link">Tarifs & Planning</a>
+      <a href="inscriptions.html" class="nav__mobile-link">Inscriptions</a>
+      <a href="contact.html" class="nav__mobile-link">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero" aria-label="Tarifs et planning">
+      <div class="container page-hero__content">
+        <p class="overline">Tarifs & Planning</p>
+        <h1>Investir dans votre passion</h1>
+        <p>Des formules adaptées à chaque projet artistique — du cours découverte à l'abonnement annuel professionnel.</p>
+      </div>
+    </section>
+
+    <!-- TARIFS -->
+    <section class="section" aria-labelledby="tarifs-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="overline">Nos formules</p>
+          <h2 id="tarifs-title">Choisissez votre abonnement</h2>
+          <div class="divider"></div>
+          <p>Tous les abonnements incluent l'accès aux spectacles de fin d'année et aux événements de l'académie.</p>
+        </div>
+
+        <div class="tarifs__grid">
+          <!-- Découverte -->
+          <div class="tarif-card reveal">
+            <div class="tarif-card__name">Découverte</div>
+            <h3>Cours à l'unité</h3>
+            <div class="tarif-card__price"><sup>€</sup>28<sub>/cours</sub></div>
+            <p style="font-size:0.85rem;color:var(--gris);">Idéal pour essayer avant de s'engager</p>
+            <ul class="tarif-card__features" role="list">
+              <li class="tarif-card__feature">1 cours au choix</li>
+              <li class="tarif-card__feature">Toutes disciplines</li>
+              <li class="tarif-card__feature">Tous niveaux</li>
+              <li class="tarif-card__feature">Réservation en ligne</li>
+              <li class="tarif-card__feature">Cours d'essai inclus</li>
+            </ul>
+            <a href="inscriptions.html" class="btn btn--outline" style="width:100%;justify-content:center;">Essayer</a>
+          </div>
+
+          <!-- Mensuel -->
+          <div class="tarif-card tarif-card--featured reveal reveal-delay-1">
+            <div class="tarif-card__badge">Le plus choisi</div>
+            <div class="tarif-card__name" style="color:var(--rose-clair);">Mensuel</div>
+            <h3>Abonnement Mensuel</h3>
+            <div class="tarif-card__price"><sup>€</sup>95<sub>/mois</sub></div>
+            <p style="font-size:0.85rem;color:var(--gris-clair);">1 cours par semaine, résiliable chaque mois</p>
+            <ul class="tarif-card__features" role="list">
+              <li class="tarif-card__feature">4 cours/mois</li>
+              <li class="tarif-card__feature">Discipline au choix</li>
+              <li class="tarif-card__feature">Accès aux ateliers</li>
+              <li class="tarif-card__feature">Gala de fin d'année inclus</li>
+              <li class="tarif-card__feature">Résiliation possible</li>
+            </ul>
+            <a href="inscriptions.html" class="btn btn--rose" style="width:100%;justify-content:center;">Choisir cette formule</a>
+          </div>
+
+          <!-- Annuel -->
+          <div class="tarif-card reveal reveal-delay-2">
+            <div class="tarif-card__name">Annuel</div>
+            <h3>Abonnement Annuel</h3>
+            <div class="tarif-card__price"><sup>€</sup>820<sub>/an</sub></div>
+            <p style="font-size:0.85rem;color:var(--gris);">Soit 68€/mois — économisez 2 mois !</p>
+            <ul class="tarif-card__features" role="list">
+              <li class="tarif-card__feature">Cours illimités</li>
+              <li class="tarif-card__feature">Toutes disciplines</li>
+              <li class="tarif-card__feature">Accès prioritaire</li>
+              <li class="tarif-card__feature">Tenue offerte</li>
+              <li class="tarif-card__feature">Spectacles inclus</li>
+            </ul>
+            <a href="inscriptions.html" class="btn btn--primary" style="width:100%;justify-content:center;">S'abonner</a>
+          </div>
+        </div>
+
+        <!-- Réductions -->
+        <div style="margin-top:4rem;" class="reveal">
+          <div style="background:var(--beige-clair);border-radius:var(--radius-card);padding:3rem;">
+            <div class="section-header" style="margin-bottom:2rem;text-align:left;">
+              <p class="overline">Réductions disponibles</p>
+              <h3>Tarifs préférentiels</h3>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;">
+              <div style="background:var(--blanc);padding:1.5rem;border-radius:var(--radius-card);box-shadow:var(--shadow);">
+                <div style="font-size:2rem;margin-bottom:0.8rem;">👶</div>
+                <h4 style="font-size:1rem;margin-bottom:0.4rem;">Enfants (4–12 ans)</h4>
+                <p style="font-size:0.88rem;"><strong style="color:var(--rose);font-size:1.2rem;">−20%</strong> sur tous les abonnements</p>
+              </div>
+              <div style="background:var(--blanc);padding:1.5rem;border-radius:var(--radius-card);box-shadow:var(--shadow);">
+                <div style="font-size:2rem;margin-bottom:0.8rem;">👨‍👩‍👧‍👦</div>
+                <h4 style="font-size:1rem;margin-bottom:0.4rem;">Famille (2+ membres)</h4>
+                <p style="font-size:0.88rem;"><strong style="color:var(--rose);font-size:1.2rem;">−15%</strong> à partir du 2e membre</p>
+              </div>
+              <div style="background:var(--blanc);padding:1.5rem;border-radius:var(--radius-card);box-shadow:var(--shadow);">
+                <div style="font-size:2rem;margin-bottom:0.8rem;">🎓</div>
+                <h4 style="font-size:1rem;margin-bottom:0.4rem;">Étudiants (−26 ans)</h4>
+                <p style="font-size:0.88rem;"><strong style="color:var(--rose);font-size:1.2rem;">−10%</strong> sur présentation carte</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANNING -->
+    <section class="section section--beige" aria-labelledby="planning-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="overline">Emploi du temps</p>
+          <h2 id="planning-title">Planning hebdomadaire</h2>
+          <div class="divider"></div>
+          <p>Filtrez par discipline ou niveau pour trouver votre créneau idéal.</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="planning__filters" role="group" aria-label="Filtrer les cours">
+          <button class="planning__filter active" data-filter="all" aria-pressed="true">Tous les cours</button>
+          <button class="planning__filter" data-filter="classique" aria-pressed="false">Classique</button>
+          <button class="planning__filter" data-filter="moderne" aria-pressed="false">Moderne</button>
+          <button class="planning__filter" data-filter="jazz" aria-pressed="false">Jazz</button>
+          <button class="planning__filter" data-filter="debutant" aria-pressed="false">Débutant</button>
+          <button class="planning__filter" data-filter="intermediaire" aria-pressed="false">Intermédiaire</button>
+          <button class="planning__filter" data-filter="avance" aria-pressed="false">Avancé</button>
+        </div>
+
+        <div class="planning__table-wrap reveal">
+          <table class="planning__table" aria-label="Planning des cours de danse">
+            <caption class="sr-only">Planning hebdomadaire des cours — filtrable par discipline et niveau</caption>
+            <thead>
+              <tr>
+                <th scope="col">Cours</th>
+                <th scope="col">Jour</th>
+                <th scope="col">Horaire</th>
+                <th scope="col">Niveau</th>
+                <th scope="col">Âge</th>
+                <th scope="col">Salle</th>
+                <th scope="col">Durée</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-discipline="classique" data-level="debutant">
+                <td><span class="cours-pill cours-pill--classique">Classique</span> Éveil Ballet</td>
+                <td>Lundi</td>
+                <td>16h30</td>
+                <td><span class="niveau-pill">Débutant</span></td>
+                <td>4–6 ans</td>
+                <td>Pavlova</td>
+                <td>45 min</td>
+              </tr>
+              <tr data-discipline="classique" data-level="debutant">
+                <td><span class="cours-pill cours-pill--classique">Classique</span> Ballet Enfants</td>
+                <td>Lundi</td>
+                <td>17h30</td>
+                <td><span class="niveau-pill">Débutant</span></td>
+                <td>7–10 ans</td>
+                <td>Pavlova</td>
+                <td>1h</td>
+              </tr>
+              <tr data-discipline="moderne" data-level="debutant">
+                <td><span class="cours-pill cours-pill--moderne">Moderne</span> Contemporain</td>
+                <td>Mardi</td>
+                <td>10h00</td>
+                <td><span class="niveau-pill">Débutant</span></td>
+                <td>Adultes</td>
+                <td>Nijinski</td>
+                <td>1h30</td>
+              </tr>
+              <tr data-discipline="jazz" data-level="debutant">
+                <td><span class="cours-pill cours-pill--jazz">Jazz</span> Jazz Débutant</td>
+                <td>Mardi</td>
+                <td>18h30</td>
+                <td><span class="niveau-pill">Débutant</span></td>
+                <td>12 ans+</td>
+                <td>Béjart</td>
+                <td>1h30</td>
+              </tr>
+              <tr data-discipline="classique" data-level="intermediaire">
+                <td><span class="cours-pill cours-pill--classique">Classique</span> Ballet Ados</td>
+                <td>Mercredi</td>
+                <td>14h00</td>
+                <td><span class="niveau-pill">Intermédiaire</span></td>
+                <td>11–15 ans</td>
+                <td>Pavlova</td>
+                <td>1h30</td>
+              </tr>
+              <tr data-discipline="moderne" data-level="intermediaire">
+                <td><span class="cours-pill cours-pill--moderne">Moderne</span> Contemporain</td>
+                <td>Mercredi</td>
+                <td>19h00</td>
+                <td><span class="niveau-pill">Intermédiaire</span></td>
+                <td>Adultes</td>
+                <td>Nijinski</td>
+                <td>2h</td>
+              </tr>
+              <tr data-discipline="classique" data-level="avance">
+                <td><span class="cours-pill cours-pill--classique">Classique</span> Ballet Avancé</td>
+                <td>Jeudi</td>
+                <td>17h00</td>
+                <td><span class="niveau-pill">Avancé</span></td>
+                <td>14 ans+</td>
+                <td>Grand Studio</td>
+                <td>2h</td>
+              </tr>
+              <tr data-discipline="jazz" data-level="intermediaire">
+                <td><span class="cours-pill cours-pill--jazz">Jazz</span> Jazz Intermédiaire</td>
+                <td>Jeudi</td>
+                <td>19h30</td>
+                <td><span class="niveau-pill">Intermédiaire</span></td>
+                <td>12 ans+</td>
+                <td>Béjart</td>
+                <td>1h30</td>
+              </tr>
+              <tr data-discipline="classique" data-level="avance">
+                <td><span class="cours-pill cours-pill--classique">Classique</span> Pointes & Répertoire</td>
+                <td>Vendredi</td>
+                <td>18h00</td>
+                <td><span class="niveau-pill">Avancé</span></td>
+                <td>16 ans+</td>
+                <td>Grand Studio</td>
+                <td>2h</td>
+              </tr>
+              <tr data-discipline="moderne" data-level="avance">
+                <td><span class="cours-pill cours-pill--moderne">Moderne</span> Création Chorégraphique</td>
+                <td>Vendredi</td>
+                <td>20h00</td>
+                <td><span class="niveau-pill">Avancé</span></td>
+                <td>Adultes</td>
+                <td>Nijinski</td>
+                <td>2h</td>
+              </tr>
+              <tr data-discipline="classique" data-level="debutant">
+                <td><span class="cours-pill cours-pill--classique">Classique</span> Ballet Adultes</td>
+                <td>Samedi</td>
+                <td>10h00</td>
+                <td><span class="niveau-pill">Débutant</span></td>
+                <td>Adultes</td>
+                <td>Pavlova</td>
+                <td>1h30</td>
+              </tr>
+              <tr data-discipline="jazz" data-level="avance">
+                <td><span class="cours-pill cours-pill--jazz">Jazz</span> Jazz Avancé</td>
+                <td>Samedi</td>
+                <td>14h00</td>
+                <td><span class="niveau-pill">Avancé</span></td>
+                <td>16 ans+</td>
+                <td>Béjart</td>
+                <td>2h</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:0.8rem;color:var(--gris);margin-top:1rem;text-align:center;">
+          * Planning indicatif — sujet à modifications. Contactez-nous pour toute question spécifique.
+        </p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band" aria-label="Inscription">
+      <div class="container reveal">
+        <p class="overline" style="color:var(--rose-clair);">Prêt à commencer ?</p>
+        <h2>Réservez votre place dès aujourd'hui</h2>
+        <p>Les places sont limitées, inscrivez-vous dès maintenant.</p>
+        <div class="btn-group" style="justify-content:center;">
+          <a href="inscriptions.html" class="btn btn--rose">S'inscrire</a>
+          <a href="contact.html" class="btn btn--outline" style="border-color:rgba(253,250,246,0.3);color:var(--blanc);">Cours d'essai gratuit</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">Académie de Danse</div>
+          <div class="footer__tagline">Paris · Fondée en 1987</div>
+          <p class="footer__desc">Une école d'exception au cœur de Paris, formant des danseurs depuis plus de 37 ans.</p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer__social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer__social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Navigation</h3>
+          <ul class="footer__links">
+            <li><a href="index.html" class="footer__link">Accueil</a></li>
+            <li><a href="professeurs.html" class="footer__link">Professeurs</a></li>
+            <li><a href="galerie.html" class="footer__link">Galerie</a></li>
+            <li><a href="tarifs.html" class="footer__link">Tarifs & Planning</a></li>
+            <li><a href="inscriptions.html" class="footer__link">Inscriptions</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Disciplines</h3>
+          <ul class="footer__links">
+            <li><a href="tarifs.html" class="footer__link">Danse Classique</a></li>
+            <li><a href="tarifs.html" class="footer__link">Danse Moderne</a></li>
+            <li><a href="tarifs.html" class="footer__link">Jazz</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Contact</h3>
+          <address style="font-style:normal;">
+            <p class="footer__contact-item">📍 12 rue de la Danse, 75006 Paris</p>
+            <p class="footer__contact-item">📞 <a href="tel:+33142001234" style="color:inherit;">01 42 00 12 34</a></p>
+            <p class="footer__contact-item">✉️ <a href="mailto:contact@academiedanse.fr" style="color:inherit;">contact@academiedanse.fr</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2025 Académie de Danse de Paris. Tous droits réservés.</p>
+        <nav class="footer__legal" aria-label="Liens légaux">
+          <a href="#" class="footer__legal-link">Mentions légales</a>
+          <a href="#" class="footer__legal-link">Politique de confidentialité</a>
+          <a href="#" class="footer__legal-link">RGPD</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

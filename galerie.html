@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie Photos — Académie de Danse de Paris</title>
+  <meta name="description" content="Découvrez en images les salles, les répétitions et les spectacles de l'Académie de Danse de Paris — danse classique, moderne et jazz.">
+  <link rel="canonical" href="https://academiedanseparis.fr/galerie.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header role="banner">
+    <nav class="nav" aria-label="Navigation principale">
+      <div class="container">
+        <div class="nav__inner">
+          <a href="index.html" class="nav__logo">Académie de Danse<span>Paris · Fondée en 1987</span></a>
+          <ul class="nav__links" role="list">
+            <li><a href="index.html" class="nav__link">Accueil</a></li>
+            <li><a href="professeurs.html" class="nav__link">Professeurs</a></li>
+            <li><a href="galerie.html" class="nav__link active" aria-current="page">Galerie</a></li>
+            <li><a href="tarifs.html" class="nav__link">Tarifs & Planning</a></li>
+            <li><a href="inscriptions.html" class="nav__link">Inscriptions</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+          <a href="inscriptions.html" class="nav__cta">S'inscrire</a>
+          <button class="nav__burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <nav id="mobile-menu" class="nav__mobile" aria-label="Menu mobile" aria-hidden="true">
+      <button class="nav__mobile-close" aria-label="Fermer le menu">✕</button>
+      <a href="index.html" class="nav__mobile-link">Accueil</a>
+      <a href="professeurs.html" class="nav__mobile-link">Professeurs</a>
+      <a href="galerie.html" class="nav__mobile-link">Galerie</a>
+      <a href="tarifs.html" class="nav__mobile-link">Tarifs & Planning</a>
+      <a href="inscriptions.html" class="nav__mobile-link">Inscriptions</a>
+      <a href="contact.html" class="nav__mobile-link">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-label="Introduction galerie">
+      <div class="container page-hero__content">
+        <p class="overline">Notre univers en images</p>
+        <h1>La vie de l'Académie</h1>
+        <p>Salles lumineuses, répétitions intenses, spectacles féeriques — plongez dans l'atmosphère unique de notre école.</p>
+      </div>
+    </section>
+
+    <!-- GALERIE -->
+    <section class="section" aria-labelledby="galerie-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="overline">Galerie</p>
+          <h2 id="galerie-title">En images</h2>
+          <div class="divider"></div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="galerie__tabs" role="tablist" aria-label="Filtres de galerie">
+          <button class="galerie__tab active" data-category="all" role="tab" aria-selected="true">Tout voir</button>
+          <button class="galerie__tab" data-category="salles" role="tab" aria-selected="false">Salles de danse</button>
+          <button class="galerie__tab" data-category="materiel" role="tab" aria-selected="false">Équipements</button>
+          <button class="galerie__tab" data-category="repetitions" role="tab" aria-selected="false">Répétitions</button>
+          <button class="galerie__tab" data-category="spectacles" role="tab" aria-selected="false">Spectacles</button>
+        </div>
+
+        <!-- Grid -->
+        <div class="galerie__grid reveal" role="region" aria-label="Galerie d'images">
+
+          <div class="galerie__item" data-category="spectacles" aria-label="Spectacle de ballet de fin d'année">
+            <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=800&q=70" alt="Corps de ballet sur scène lors du spectacle de fin d'année" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="salles" aria-label="Salle Pavlova avec barres et miroirs">
+            <img src="https://images.unsplash.com/photo-1545959570-a94084071b5d?w=600&q=70" alt="Salle Pavlova — barres au mur et grands miroirs" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="repetitions" aria-label="Répétition de danse classique">
+            <img src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=600&q=70" alt="Élèves en répétition de ballet classique, travail au barre" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="repetitions" aria-label="Cours de danse contemporaine">
+            <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?w=600&q=70" alt="Danseuse en cours de danse contemporaine" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="materiel" aria-label="Détail des pointes et chaussons de ballet">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?w=600&q=70" alt="Chaussons de pointe et chaussures de ballet posés au sol" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="spectacles" aria-label="Gala de fin d'année, scène du Châtelet">
+            <img src="https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?w=600&q=70" alt="Scène lors du gala de fin d'année, éclairage dramatique" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="salles" aria-label="Grand studio de répétition">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=600&q=70" alt="Grand studio lumineux avec parquet de danse adapté" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="repetitions" aria-label="Répétition de jazz en groupe">
+            <img src="https://images.unsplash.com/photo-1535648960890-b7b1f41e5e0b?w=600&q=70" alt="Groupe d'élèves en répétition de jazz" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="materiel" aria-label="Barres de danse fixées au mur">
+            <img src="https://images.unsplash.com/photo-1559829604-a34f93dac62b?w=600&q=70" alt="Barres de danse en acajou fixées face au miroir" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="spectacles" aria-label="Pas de deux lors du spectacle de printemps">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=600&q=70" alt="Pas de deux lors du spectacle de printemps" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="salles" aria-label="Salle Nijinski pour la danse contemporaine">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=70" alt="Salle Nijinski — espace contemporain avec sol en linoléum" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+          <div class="galerie__item" data-category="repetitions" aria-label="Travail de stretching et assouplissement">
+            <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=600&q=70" alt="Élève en exercice d'assouplissement au barre" loading="lazy">
+            <div class="galerie__item-overlay" aria-hidden="true"><span>⊕</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse d'images" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Fermer la visionneuse">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev" aria-label="Image précédente">‹</button>
+    <img class="lightbox__img" src="" alt="" loading="lazy">
+    <button class="lightbox__nav lightbox__nav--next" aria-label="Image suivante">›</button>
+  </div>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">Académie de Danse</div>
+          <div class="footer__tagline">Paris · Fondée en 1987</div>
+          <p class="footer__desc">Une école d'exception au cœur de Paris, formant des danseurs depuis plus de 37 ans.</p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer__social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer__social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Navigation</h3>
+          <ul class="footer__links">
+            <li><a href="index.html" class="footer__link">Accueil</a></li>
+            <li><a href="professeurs.html" class="footer__link">Professeurs</a></li>
+            <li><a href="galerie.html" class="footer__link">Galerie</a></li>
+            <li><a href="tarifs.html" class="footer__link">Tarifs & Planning</a></li>
+            <li><a href="inscriptions.html" class="footer__link">Inscriptions</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Disciplines</h3>
+          <ul class="footer__links">
+            <li><a href="tarifs.html" class="footer__link">Danse Classique</a></li>
+            <li><a href="tarifs.html" class="footer__link">Danse Moderne</a></li>
+            <li><a href="tarifs.html" class="footer__link">Jazz</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Contact</h3>
+          <address style="font-style:normal;">
+            <p class="footer__contact-item">📍 12 rue de la Danse, 75006 Paris</p>
+            <p class="footer__contact-item">📞 <a href="tel:+33142001234" style="color:inherit;">01 42 00 12 34</a></p>
+            <p class="footer__contact-item">✉️ <a href="mailto:contact@academiedanse.fr" style="color:inherit;">contact@academiedanse.fr</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2025 Académie de Danse de Paris. Tous droits réservés.</p>
+        <nav class="footer__legal" aria-label="Liens légaux">
+          <a href="#" class="footer__legal-link">Mentions légales</a>
+          <a href="#" class="footer__legal-link">Politique de confidentialité</a>
+          <a href="#" class="footer__legal-link">RGPD</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

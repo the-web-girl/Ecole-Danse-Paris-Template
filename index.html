@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Académie de Danse de Paris — Classique, Moderne & Jazz</title>
+  <meta name="description" content="L'Académie de Danse de Paris propose des cours de danse classique, moderne et jazz pour tous niveaux, du débutant au professionnel. Située dans le 6e arrondissement.">
+  <meta name="keywords" content="école de danse Paris, danse classique Paris, cours danse moderne, jazz danse, académie de danse, ballet Paris">
+  <meta property="og:title" content="Académie de Danse de Paris">
+  <meta property="og:description" content="École de danse d'excellence au cœur de Paris — Classique, Moderne & Jazz">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://academiedanseparis.fr/">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" defer></script>
+</head>
+<body>
+
+  <!-- Skip link accessibilité -->
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header role="banner">
+    <nav class="nav" aria-label="Navigation principale">
+      <div class="container">
+        <div class="nav__inner">
+          <a href="index.html" class="nav__logo" aria-label="Académie de Danse de Paris — Accueil">
+            Académie de Danse
+            <span>Paris · Fondée en 1987</span>
+          </a>
+          <ul class="nav__links" role="list">
+            <li><a href="index.html" class="nav__link active" aria-current="page">Accueil</a></li>
+            <li><a href="professeurs.html" class="nav__link">Professeurs</a></li>
+            <li><a href="galerie.html" class="nav__link">Galerie</a></li>
+            <li><a href="tarifs.html" class="nav__link">Tarifs & Planning</a></li>
+            <li><a href="inscriptions.html" class="nav__link">Inscriptions</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+          <a href="inscriptions.html" class="nav__cta" aria-label="S'inscrire à l'académie">S'inscrire</a>
+          <button class="nav__burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu de navigation">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu" class="nav__mobile" aria-label="Menu mobile" aria-hidden="true">
+      <button class="nav__mobile-close" aria-label="Fermer le menu">✕</button>
+      <a href="index.html" class="nav__mobile-link">Accueil</a>
+      <a href="professeurs.html" class="nav__mobile-link">Professeurs</a>
+      <a href="galerie.html" class="nav__mobile-link">Galerie</a>
+      <a href="tarifs.html" class="nav__mobile-link">Tarifs & Planning</a>
+      <a href="inscriptions.html" class="nav__mobile-link">Inscriptions</a>
+      <a href="contact.html" class="nav__mobile-link">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ========== MAIN ========== -->
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Présentation de l'académie">
+      <div class="hero__bg" role="presentation">
+        <img
+          src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=1920&q=75"
+          alt="Danseuse de ballet sur scène, lumières tamisées"
+          class="hero__image"
+          fetchpriority="high"
+        >
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__content">
+        <p class="overline hero__eyebrow">Paris · Depuis 1987</p>
+        <h1 class="hero__title">
+          L'art de la danse,<br><em>sublimé</em>
+        </h1>
+        <p class="hero__subtitle">Classique, moderne et jazz — une école où la technique rencontre l'expression artistique.</p>
+        <div class="hero__actions btn-group">
+          <a href="inscriptions.html" class="btn btn--light">S'inscrire</a>
+          <a href="contact.html" class="btn btn--outline" style="border-color:rgba(253,250,246,0.5);color:var(--blanc);">Demander un essai</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+        <span>Défiler</span>
+      </div>
+    </section>
+
+    <!-- PRÉSENTATION -->
+    <section class="section" id="presentation" aria-labelledby="presentation-title">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center;">
+          <div class="reveal">
+            <p class="overline">Notre histoire</p>
+            <h2 id="presentation-title">Une académie d'excellence au cœur de Paris</h2>
+            <div class="divider"></div>
+            <p style="font-size:1.05rem;line-height:1.9;margin-bottom:1.5rem;">Fondée en 1987 dans le 6<sup>e</sup> arrondissement, l'Académie de Danse de Paris est une institution reconnue pour la qualité de son enseignement et son rayonnement artistique.</p>
+            <p style="line-height:1.9;margin-bottom:2.5rem;">Nos professeurs, issus des plus grandes compagnies nationales et internationales, transmettent leur passion et leur savoir-faire à des élèves de tous âges et de tous niveaux, du premier pas à la scène professionnelle.</p>
+            <div class="btn-group">
+              <a href="professeurs.html" class="btn btn--primary">Rencontrer nos professeurs</a>
+              <a href="tarifs.html" class="btn btn--outline">Voir les cours</a>
+            </div>
+          </div>
+          <div class="reveal reveal-delay-2">
+            <div style="position:relative;">
+              <img
+                src="https://images.unsplash.com/photo-1545959570-a94084071b5d?w=800&q=75"
+                alt="Salle de répétition avec barres et miroirs de l'académie"
+                style="border-radius:8px;box-shadow:var(--shadow-hover);width:100%;"
+                loading="lazy"
+              >
+              <div style="position:absolute;bottom:-2rem;left:-2rem;background:var(--noir);color:var(--blanc);padding:1.5rem 2rem;border-radius:8px;box-shadow:var(--shadow-hover);">
+                <div style="font-family:var(--font-serif);font-size:2.8rem;line-height:1;">37+</div>
+                <div style="font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;opacity:0.6;margin-top:3px;">Années d'excellence</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Stats -->
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:7rem;padding-top:4rem;border-top:1px solid var(--beige);">
+          <div class="reveal" style="text-align:center;">
+            <div style="font-family:var(--font-serif);font-size:3.5rem;color:var(--rose);line-height:1;">450+</div>
+            <div style="font-size:0.8rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gris);margin-top:0.5rem;">Élèves</div>
+          </div>
+          <div class="reveal reveal-delay-1" style="text-align:center;">
+            <div style="font-family:var(--font-serif);font-size:3.5rem;color:var(--rose);line-height:1;">12</div>
+            <div style="font-size:0.8rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gris);margin-top:0.5rem;">Professeurs</div>
+          </div>
+          <div class="reveal reveal-delay-2" style="text-align:center;">
+            <div style="font-family:var(--font-serif);font-size:3.5rem;color:var(--rose);line-height:1;">3</div>
+            <div style="font-size:0.8rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gris);margin-top:0.5rem;">Disciplines</div>
+          </div>
+          <div class="reveal reveal-delay-3" style="text-align:center;">
+            <div style="font-family:var(--font-serif);font-size:3.5rem;color:var(--rose);line-height:1;">5</div>
+            <div style="font-size:0.8rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gris);margin-top:0.5rem;">Salles de danse</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DISCIPLINES -->
+    <section class="section section--dark" id="disciplines" aria-labelledby="disciplines-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="overline">Nos disciplines</p>
+          <h2 id="disciplines-title">Trois arts, une passion</h2>
+          <div class="divider"></div>
+          <p>De la précision du ballet classique à la liberté du jazz, chaque style est enseigné avec exigence et bienveillance.</p>
+        </div>
+        <div class="disciplines__grid reveal">
+          <article class="discipline-card" aria-label="Danse classique">
+            <img
+              src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=800&q=70"
+              alt="Danseuse de ballet en pointe, robe blanche"
+              class="discipline-card__image"
+              loading="lazy"
+            >
+            <div class="discipline-card__overlay">
+              <div class="discipline-card__num">01</div>
+              <h3 class="discipline-card__title">Danse Classique</h3>
+              <p class="discipline-card__desc">La technique académique dans toute sa rigueur et sa grâce. Du barre travail à la pointe, une formation complète pour tous les niveaux.</p>
+              <a href="tarifs.html" class="discipline-card__link" aria-label="Voir les cours de danse classique">Découvrir →</a>
+            </div>
+          </article>
+          <article class="discipline-card" aria-label="Danse moderne">
+            <img
+              src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?w=800&q=70"
+              alt="Danseuse contemporaine en mouvement expressif"
+              class="discipline-card__image"
+              loading="lazy"
+            >
+            <div class="discipline-card__overlay">
+              <div class="discipline-card__num">02</div>
+              <h3 class="discipline-card__title">Danse Moderne</h3>
+              <p class="discipline-card__desc">Une exploration du mouvement contemporain, entre sol et espace, pour exprimer l'émotion sans contrainte esthétique.</p>
+              <a href="tarifs.html" class="discipline-card__link" aria-label="Voir les cours de danse moderne">Découvrir →</a>
+            </div>
+          </article>
+          <article class="discipline-card" aria-label="Jazz">
+            <img
+              src="https://images.unsplash.com/photo-1547153760-18fc86324498?w=800&q=70"
+              alt="Danseuse de jazz en costume noir, position dynamique"
+              class="discipline-card__image"
+              loading="lazy"
+            >
+            <div class="discipline-card__overlay">
+              <div class="discipline-card__num">03</div>
+              <h3 class="discipline-card__title">Jazz</h3>
+              <p class="discipline-card__desc">Rythme, énergie et musicalité. Le jazz allie technique classique et expressions afro-américaines dans un style unique et vibrant.</p>
+              <a href="tarifs.html" class="discipline-card__link" aria-label="Voir les cours de jazz">Découvrir →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALEURS -->
+    <section class="section section--beige" aria-labelledby="valeurs-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="overline">Nos valeurs</p>
+          <h2 id="valeurs-title">Ce qui nous guide</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="valeurs__grid">
+          <div class="valeur-item reveal">
+            <div class="valeur-item__icon" aria-hidden="true">🎯</div>
+            <h3>Rigueur</h3>
+            <p>Une technique irréprochable est le fondement de tout artiste accompli. Nous cultivons la discipline et la précision à chaque cours.</p>
+          </div>
+          <div class="valeur-item reveal reveal-delay-1">
+            <div class="valeur-item__icon" aria-hidden="true">💫</div>
+            <h3>Expression</h3>
+            <p>La danse est un langage. Nous encourageons chaque élève à trouver sa voix artistique unique et à la développer pleinement.</p>
+          </div>
+          <div class="valeur-item reveal reveal-delay-2">
+            <div class="valeur-item__icon" aria-hidden="true">✨</div>
+            <h3>Créativité</h3>
+            <p>Au-delà de la technique, nous cultivons l'imaginaire et l'audace artistique pour former des danseurs complets et innovants.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APERÇU DES COURS -->
+    <section class="section" aria-labelledby="cours-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="overline">Nos cours</p>
+          <h2 id="cours-title">Trouver son cours idéal</h2>
+          <div class="divider"></div>
+          <p>Des cours adaptés à chaque âge, chaque niveau et chaque ambition artistique.</p>
+        </div>
+        <div class="cours-apercu__grid">
+          <article class="cours-card reveal">
+            <div class="cours-card__accent"></div>
+            <div class="cours-card__body">
+              <div class="cours-card__tag">Danse Classique</div>
+              <h3 class="cours-card__title">Ballet Débutant</h3>
+              <p>Introduction aux bases du ballet : posture, positions des pieds et des bras, travail au barre.</p>
+              <div class="cours-card__infos">
+                <span class="cours-card__info">🕐 1h30</span>
+                <span class="cours-card__info">👤 Dès 7 ans</span>
+                <span class="cours-card__info">📍 Salle Pavlova</span>
+              </div>
+            </div>
+          </article>
+          <article class="cours-card reveal reveal-delay-1">
+            <div class="cours-card__accent" style="background:var(--or);"></div>
+            <div class="cours-card__body">
+              <div class="cours-card__tag" style="color:var(--or);">Danse Moderne</div>
+              <h3 class="cours-card__title">Contemporain Adulte</h3>
+              <p>Exploration du mouvement, improvisation guidée et création chorégraphique. Ouvert à tous.</p>
+              <div class="cours-card__infos">
+                <span class="cours-card__info">🕐 2h</span>
+                <span class="cours-card__info">👤 Adultes</span>
+                <span class="cours-card__info">📍 Salle Nijinski</span>
+              </div>
+            </div>
+          </article>
+          <article class="cours-card reveal">
+            <div class="cours-card__accent" style="background:var(--noir);"></div>
+            <div class="cours-card__body">
+              <div class="cours-card__tag" style="color:var(--noir-doux);">Jazz</div>
+              <h3 class="cours-card__title">Jazz Intermédiaire</h3>
+              <p>Technique jazz approfondie, isolation, style Broadway et travail chorégraphique en groupe.</p>
+              <div class="cours-card__infos">
+                <span class="cours-card__info">🕐 1h30</span>
+                <span class="cours-card__info">👤 12 ans+</span>
+                <span class="cours-card__info">📍 Salle Béjart</span>
+              </div>
+            </div>
+          </article>
+          <article class="cours-card reveal reveal-delay-1">
+            <div class="cours-card__accent" style="background:var(--rose);"></div>
+            <div class="cours-card__body">
+              <div class="cours-card__tag">Niveau Professionnel</div>
+              <h3 class="cours-card__title">Préparation Scène</h3>
+              <p>Perfectionnement technique et artistique pour les élèves engagés dans les représentations et compétitions.</p>
+              <div class="cours-card__infos">
+                <span class="cours-card__info">🕐 3h</span>
+                <span class="cours-card__info">👤 Sur audition</span>
+                <span class="cours-card__info">📍 Grand Studio</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div style="text-align:center;margin-top:3rem;" class="reveal">
+          <a href="tarifs.html" class="btn btn--primary">Voir tous les cours & horaires</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="cta-band" aria-label="Inscriptions et essai">
+      <div class="container">
+        <div class="reveal">
+          <p class="overline" style="color:var(--rose-clair);">Rejoignez-nous</p>
+          <h2>Votre premier cours vous attend</h2>
+          <p>Profitez d'un cours d'essai gratuit pour toute inscription avant le 30 septembre.</p>
+          <div class="btn-group" style="justify-content:center;">
+            <a href="inscriptions.html" class="btn btn--rose">S'inscrire maintenant</a>
+            <a href="contact.html" class="btn btn--outline" style="border-color:rgba(253,250,246,0.3);color:var(--blanc);">Demander un essai gratuit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TÉMOIGNAGES -->
+    <section class="section section--beige" aria-labelledby="temoignages-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="overline">Témoignages</p>
+          <h2 id="temoignages-title">Ce que disent nos élèves</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="testimonials__slider">
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="testimonial-card__text">« Une école d'une qualité exceptionnelle. Mes filles progressent depuis 4 ans et s'épanouissent pleinement grâce à des professeurs passionnés et bienveillants. »</p>
+            <footer class="testimonial-card__author">
+              <img src="https://i.pravatar.cc/100?img=47" alt="Photo de Marie L." class="testimonial-card__avatar" loading="lazy">
+              <div>
+                <div class="testimonial-card__name">Marie L.</div>
+                <div class="testimonial-card__role">Mère d'élèves — depuis 2020</div>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal reveal-delay-1">
+            <div class="testimonial-card__stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="testimonial-card__text">« J'ai repris la danse à 35 ans après 15 ans d'arrêt. L'accueil et la pédagogie m'ont remis en confiance dès le premier cours. Une révélation. »</p>
+            <footer class="testimonial-card__author">
+              <img src="https://i.pravatar.cc/100?img=32" alt="Photo de Sophie M." class="testimonial-card__avatar" loading="lazy">
+              <div>
+                <div class="testimonial-card__name">Sophie M.</div>
+                <div class="testimonial-card__role">Cours adultes — depuis 2022</div>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal reveal-delay-2">
+            <div class="testimonial-card__stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="testimonial-card__text">« Grâce au cursus professionnel, j'ai intégré le Corps de Ballet de l'Opéra de Lyon. L'exigence de l'académie m'a parfaitement préparé. »</p>
+            <footer class="testimonial-card__author">
+              <img src="https://i.pravatar.cc/100?img=12" alt="Photo de Thomas R." class="testimonial-card__avatar" loading="lazy">
+              <div>
+                <div class="testimonial-card__name">Thomas R.</div>
+                <div class="testimonial-card__role">Niveau professionnel — Promo 2023</div>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="overline">Questions fréquentes</p>
+          <h2 id="faq-title">Tout ce que vous souhaitez savoir</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="faq__list reveal" role="list">
+          <div class="faq__item" role="listitem">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-1">
+              À partir de quel âge peut-on commencer la danse ?
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer" id="faq-1" role="region">
+              <p>Nous accueillons les enfants dès 4 ans pour nos cours d'éveil corporel. Les cours de danse classique, moderne et jazz commencent à partir de 7 ans. Des cours adultes sont proposés sans limite d'âge supérieure.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-2">
+              Faut-il avoir une expérience préalable pour s'inscrire ?
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer" id="faq-2" role="region">
+              <p>Absolument pas ! Nous proposons des cours pour tous les niveaux, des débutants complets aux danseurs avancés. Un entretien d'évaluation est organisé pour les inscriptions en niveau intermédiaire ou avancé afin de vous orienter vers le cours le plus adapté.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-3">
+              Comment fonctionne le cours d'essai gratuit ?
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer" id="faq-3" role="region">
+              <p>Contactez-nous via le formulaire ou par téléphone pour demander votre cours d'essai. Nous vous orienterons vers le cours adapté à votre profil et niveau. Le cours d'essai est entièrement gratuit et sans engagement.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-4">
+              Quelles tenues sont requises pour les cours ?
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer" id="faq-4" role="region">
+              <p>Pour la danse classique : justaucorps, collants et chaussons (pointes pour les niveaux avancés). Pour la danse moderne et jazz : tenue souple, chaussettes ou chaussures de jazz. Nous vous fournirons une liste complète lors de l'inscription.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-5">
+              Y a-t-il des représentations publiques ?
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer" id="faq-5" role="region">
+              <p>Oui ! Chaque année, notre grand spectacle de fin d'année a lieu en juin au Théâtre du Châtelet. Des petites représentations et galas intermédiaires sont organisés au cours de l'année. Tous les élèves (sauf débutants) y participent.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">Académie de Danse</div>
+          <div class="footer__tagline">Paris · Fondée en 1987</div>
+          <p class="footer__desc">Une école d'exception au cœur de Paris, formant des danseurs depuis plus de 37 ans.</p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="Instagram de l'académie"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" class="footer__social" aria-label="Facebook de l'académie"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" class="footer__social" aria-label="YouTube de l'académie"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Navigation</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="index.html" class="footer__link">Accueil</a></li>
+            <li><a href="professeurs.html" class="footer__link">Professeurs</a></li>
+            <li><a href="galerie.html" class="footer__link">Galerie</a></li>
+            <li><a href="tarifs.html" class="footer__link">Tarifs & Planning</a></li>
+            <li><a href="inscriptions.html" class="footer__link">Inscriptions</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Disciplines</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="tarifs.html" class="footer__link">Danse Classique</a></li>
+            <li><a href="tarifs.html" class="footer__link">Danse Moderne</a></li>
+            <li><a href="tarifs.html" class="footer__link">Jazz</a></li>
+            <li><a href="inscriptions.html" class="footer__link">Niveau Professionnel</a></li>
+            <li><a href="tarifs.html" class="footer__link">Cours Adultes</a></li>
+            <li><a href="tarifs.html" class="footer__link">Éveil Corporel</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Contact</h3>
+          <address style="font-style:normal;">
+            <p class="footer__contact-item">📍 12 rue de la Danse, 75006 Paris</p>
+            <p class="footer__contact-item">📞 <a href="tel:+33142001234" style="color:inherit;">01 42 00 12 34</a></p>
+            <p class="footer__contact-item">✉️ <a href="mailto:contact@academiedanse.fr" style="color:inherit;">contact@academiedanse.fr</a></p>
+          </address>
+          <div style="margin-top:1.2rem;">
+            <div class="footer__heading" style="margin-bottom:0.7rem;">Horaires d'accueil</div>
+            <p class="footer__contact-item">Lun–Ven : 9h–21h</p>
+            <p class="footer__contact-item">Samedi : 9h–18h</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2025 Académie de Danse de Paris. Tous droits réservés.</p>
+        <nav class="footer__legal" aria-label="Liens légaux">
+          <a href="#" class="footer__legal-link">Mentions légales</a>
+          <a href="#" class="footer__legal-link">Politique de confidentialité</a>
+          <a href="#" class="footer__legal-link">RGPD</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

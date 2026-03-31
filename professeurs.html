@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos Professeurs — Académie de Danse de Paris</title>
+  <meta name="description" content="Découvrez les professeurs de l'Académie de Danse de Paris : artistes issus des plus grandes compagnies de danse classique, moderne et jazz.">
+  <link rel="canonical" href="https://academiedanseparis.fr/professeurs.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header role="banner">
+    <nav class="nav" aria-label="Navigation principale">
+      <div class="container">
+        <div class="nav__inner">
+          <a href="index.html" class="nav__logo">Académie de Danse<span>Paris · Fondée en 1987</span></a>
+          <ul class="nav__links" role="list">
+            <li><a href="index.html" class="nav__link">Accueil</a></li>
+            <li><a href="professeurs.html" class="nav__link active" aria-current="page">Professeurs</a></li>
+            <li><a href="galerie.html" class="nav__link">Galerie</a></li>
+            <li><a href="tarifs.html" class="nav__link">Tarifs & Planning</a></li>
+            <li><a href="inscriptions.html" class="nav__link">Inscriptions</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+          <a href="inscriptions.html" class="nav__cta">S'inscrire</a>
+          <button class="nav__burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <nav id="mobile-menu" class="nav__mobile" aria-label="Menu mobile" aria-hidden="true">
+      <button class="nav__mobile-close" aria-label="Fermer le menu">✕</button>
+      <a href="index.html" class="nav__mobile-link">Accueil</a>
+      <a href="professeurs.html" class="nav__mobile-link">Professeurs</a>
+      <a href="galerie.html" class="nav__mobile-link">Galerie</a>
+      <a href="tarifs.html" class="nav__mobile-link">Tarifs & Planning</a>
+      <a href="inscriptions.html" class="nav__mobile-link">Inscriptions</a>
+      <a href="contact.html" class="nav__mobile-link">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-label="Présentation des professeurs">
+      <div class="container page-hero__content">
+        <p class="overline">Notre équipe pédagogique</p>
+        <h1>Des artistes à votre service</h1>
+        <p>Nos professeurs sont des artistes accomplis, formés dans les grandes institutions internationales, passionnés par la transmission de leur art.</p>
+      </div>
+    </section>
+
+    <!-- PROFESSEURS -->
+    <section class="section" aria-labelledby="profs-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="overline">L'équipe</p>
+          <h2 id="profs-title">12 professeurs passionnés</h2>
+          <div class="divider"></div>
+          <p>Chacun apporte une expertise unique, nourrie par une carrière artistique riche et une pédagogie exigeante.</p>
+        </div>
+
+        <div class="profs__grid">
+          <!-- Prof 1 -->
+          <article class="prof-card reveal">
+            <div class="prof-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1609899537878-4093b5c57d78?w=600&q=70" alt="Portrait d'Isabelle Morel, directrice artistique et professeure de danse classique" class="prof-card__image" loading="lazy">
+              <span class="prof-card__discipline">Danse Classique</span>
+            </div>
+            <div class="prof-card__body">
+              <h3 class="prof-card__name">Isabelle Morel</h3>
+              <p class="prof-card__title">Directrice artistique · Ballet</p>
+              <p class="prof-card__bio">Ancienne Étoile de l'Opéra National de Paris, Isabelle Morel a dansé sous la direction de Rudolf Noureev avant de se consacrer à la transmission. Elle dirige l'académie depuis 2003.</p>
+              <div class="prof-card__badges">
+                <span class="badge">Opéra de Paris</span>
+                <span class="badge">DE en danse</span>
+                <span class="badge">+ 25 ans d'expérience</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Prof 2 -->
+          <article class="prof-card reveal reveal-delay-1">
+            <div class="prof-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=70" alt="Portrait de Marc Thiébault, professeur de danse contemporaine" class="prof-card__image" loading="lazy">
+              <span class="prof-card__discipline" style="background:var(--or);">Danse Moderne</span>
+            </div>
+            <div class="prof-card__body">
+              <h3 class="prof-card__name">Marc Thiébault</h3>
+              <p class="prof-card__title">Danse Contemporaine</p>
+              <p class="prof-card__bio">Chorégraphe et interprète, Marc a travaillé avec William Forsythe et la compagnie Batsheva. Son approche mêle improvisation, Feldenkrais et technique Limon.</p>
+              <div class="prof-card__badges">
+                <span class="badge">Compagnie Batsheva</span>
+                <span class="badge">MFA Chorégraphie</span>
+                <span class="badge">CA en danse</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Prof 3 -->
+          <article class="prof-card reveal reveal-delay-2">
+            <div class="prof-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=70" alt="Portrait de Sophie Delacroix, professeure de jazz et comédie musicale" class="prof-card__image" loading="lazy">
+              <span class="prof-card__discipline" style="background:var(--noir);">Jazz</span>
+            </div>
+            <div class="prof-card__body">
+              <h3 class="prof-card__name">Sophie Delacroix</h3>
+              <p class="prof-card__title">Jazz · Comédie Musicale</p>
+              <p class="prof-card__bio">Formée au Conservatoire National Supérieur, Sophie a brillé dans les plus grandes productions du Boulevard. Elle enseigne le jazz technique, le Broadway style et la comédie musicale.</p>
+              <div class="prof-card__badges">
+                <span class="badge">CNSMD Paris</span>
+                <span class="badge">Broadway NYC</span>
+                <span class="badge">DE en danse</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Prof 4 -->
+          <article class="prof-card reveal">
+            <div class="prof-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&q=70" alt="Portrait de Clara Fontaine, professeure de ballet classique niveaux enfants" class="prof-card__image" loading="lazy">
+              <span class="prof-card__discipline">Danse Classique</span>
+            </div>
+            <div class="prof-card__body">
+              <h3 class="prof-card__name">Clara Fontaine</h3>
+              <p class="prof-card__title">Ballet Classique · Jeunes</p>
+              <p class="prof-card__bio">Ancienne soliste du Ballet de Marseille, Clara se spécialise dans l'enseignement aux enfants et adolescents. Sa pédagogie bienveillante développe la confiance en soi autant que la technique.</p>
+              <div class="prof-card__badges">
+                <span class="badge">Ballet de Marseille</span>
+                <span class="badge">Méthode R.A.D.</span>
+                <span class="badge">Éveil 4-7 ans</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Prof 5 -->
+          <article class="prof-card reveal reveal-delay-1">
+            <div class="prof-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&q=70" alt="Portrait de Karim Benali, professeur de danse africaine et modern jazz" class="prof-card__image" loading="lazy">
+              <span class="prof-card__discipline" style="background:var(--noir);">Jazz</span>
+            </div>
+            <div class="prof-card__body">
+              <h3 class="prof-card__name">Karim Benali</h3>
+              <p class="prof-card__title">Jazz Africain · Street Jazz</p>
+              <p class="prof-card__bio">Danseur et pédagogue de renom, Karim apporte une vision afro-contemporaine du jazz. Formé à Dakar et Paris, il intègre traditions africaines et modernité dans ses chorégraphies.</p>
+              <div class="prof-card__badges">
+                <span class="badge">École Mudra Afrique</span>
+                <span class="badge">DE en danse</span>
+                <span class="badge">Afro-jazz</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Prof 6 -->
+          <article class="prof-card reveal reveal-delay-2">
+            <div class="prof-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&q=70" alt="Portrait d'Elena Vasquez, professeure de danse classique et pointe" class="prof-card__image" loading="lazy">
+              <span class="prof-card__discipline">Danse Classique</span>
+            </div>
+            <div class="prof-card__body">
+              <h3 class="prof-card__name">Elena Vasquez</h3>
+              <p class="prof-card__title">Ballet · Niveaux Avancés</p>
+              <p class="prof-card__bio">Ancienne première danseuse du Ballet National d'Espagne et du Ballet de l'Opéra de Lyon, Elena enseigne les niveaux avancés avec une exigence et une élégance incomparables.</p>
+              <div class="prof-card__badges">
+                <span class="badge">Ballet Opéra Lyon</span>
+                <span class="badge">Prix Lausanne</span>
+                <span class="badge">Enseignement pointe</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band" aria-label="Rejoindre l'académie">
+      <div class="container">
+        <div class="reveal">
+          <p class="overline" style="color:var(--rose-clair);">Prêt à commencer ?</p>
+          <h2>Apprenez auprès des meilleurs</h2>
+          <p>Inscrivez-vous et bénéficiez d'un cours d'essai gratuit avec l'un de nos professeurs.</p>
+          <div class="btn-group" style="justify-content:center;">
+            <a href="inscriptions.html" class="btn btn--rose">S'inscrire</a>
+            <a href="contact.html" class="btn btn--outline" style="border-color:rgba(253,250,246,0.3);color:var(--blanc);">Nous contacter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">Académie de Danse</div>
+          <div class="footer__tagline">Paris · Fondée en 1987</div>
+          <p class="footer__desc">Une école d'exception au cœur de Paris, formant des danseurs depuis plus de 37 ans.</p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer__social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer__social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Navigation</h3>
+          <ul class="footer__links">
+            <li><a href="index.html" class="footer__link">Accueil</a></li>
+            <li><a href="professeurs.html" class="footer__link">Professeurs</a></li>
+            <li><a href="galerie.html" class="footer__link">Galerie</a></li>
+            <li><a href="tarifs.html" class="footer__link">Tarifs & Planning</a></li>
+            <li><a href="inscriptions.html" class="footer__link">Inscriptions</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Disciplines</h3>
+          <ul class="footer__links">
+            <li><a href="tarifs.html" class="footer__link">Danse Classique</a></li>
+            <li><a href="tarifs.html" class="footer__link">Danse Moderne</a></li>
+            <li><a href="tarifs.html" class="footer__link">Jazz</a></li>
+            <li><a href="inscriptions.html" class="footer__link">Niveau Professionnel</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Contact</h3>
+          <address style="font-style:normal;">
+            <p class="footer__contact-item">📍 12 rue de la Danse, 75006 Paris</p>
+            <p class="footer__contact-item">📞 <a href="tel:+33142001234" style="color:inherit;">01 42 00 12 34</a></p>
+            <p class="footer__contact-item">✉️ <a href="mailto:contact@academiedanse.fr" style="color:inherit;">contact@academiedanse.fr</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2025 Académie de Danse de Paris. Tous droits réservés.</p>
+        <nav class="footer__legal" aria-label="Liens légaux">
+          <a href="#" class="footer__legal-link">Mentions légales</a>
+          <a href="#" class="footer__legal-link">Politique de confidentialité</a>
+          <a href="#" class="footer__legal-link">RGPD</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
